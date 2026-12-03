@@ -1,0 +1,135 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #263347;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.navbar {
+    background-color: #071b35 !important;
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #a8c7f0;
+}
+
+.hero {
+    background: linear-gradient(135deg, #071b35, #174a80);
+    color: white;
+    padding: 110px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 8vw, 76px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    color: #dce8f7;
+}
+
+.hero .eyebrow {
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.hero .btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+}
+
+main {
+    max-width: 1000px !important;
+}
+
+h2 {
+    color: #071b35;
+    font-size: 32px;
+    font-weight: bold;
+    border-bottom: 3px solid #174a80;
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+}
+
+h3 {
+    color: #174a80;
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+h4 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #263347;
+}
+
+.resume-card {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 22px;
+    border-radius: 10px;
+    border-left: 5px solid #174a80;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+section {
+    scroll-margin-top: 25px;
+}
+
+footer {
+    background-color: #071b35;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p {
+    margin: 4px;
+}
+
+@media (max-width: 600px) {
+    .nav-links a {
+        margin-left: 10px;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .resume-card {
+        padding: 20px;
+    }
+}
+.profile-photo {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    margin: 25px auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
